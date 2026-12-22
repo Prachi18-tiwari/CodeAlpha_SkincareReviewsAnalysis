@@ -1,0 +1,11 @@
+# Local datasets and generated exports
+*.csv
+
+# Jupyter generated files
+.ipynb_checkpoints/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
