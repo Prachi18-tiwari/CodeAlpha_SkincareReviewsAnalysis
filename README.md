@@ -18,7 +18,7 @@ The public GitHub repository is named `CodeAlpha_SkincareReviewsAnalysis`, follo
 ## Project contents
 
 - `eda.ipynb` — project index linking to the four CodeAlpha task notebooks.
-- `Task_1_Web_Scraping/task_1_web_scraping.ipynb` — inspects the supplied Open Food Facts export and scrapes a serum export from Open Beauty Facts.
+- `Task_1_Web_Scraping/task_1_web_scraping.ipynb` — inspects your supplied Open Beauty Facts export and scrapes a serum export from its portal.
 - `Task_2_EDA/task_2_eda.ipynb` — data structure, quality checks, descriptive statistics, and EDA findings.
 - `Task_3_Data_Visualization/task_3_visualization.ipynb` — rating, skin-type, and review-length charts.
 - `Task_4_Sentiment_Analysis/task_4_sentiment_analysis.ipynb` — text preparation, classification, and model evaluation.
@@ -31,13 +31,13 @@ The CSV datasets are intentionally not included in this repository. They may con
 Place the datasets you are authorized to use in the project root:
 
 - `reviews_0-250.csv`
-- `openfoodfacts_export.csv` — the supplied Open Food Facts export; despite its `.csv` extension, it is tab-separated.
+- `openfoodfacts_export.csv` — your supplied Open Beauty Facts portal export; despite its `.csv` extension, it is tab-separated.
 
-Task 1 reads `openfoodfacts_export.csv` as a tab-separated file and then collects a live serum export from Open Beauty Facts. Tasks 2-4 read `reviews_0-250.csv` from the repository root or the task notebook's parent folder. The CSV datasets are intentionally excluded from GitHub; get them from their original sources and add the source URLs and license/attribution details here before submitting. Do not upload review data unless you have confirmed its license and permission to redistribute it.
+Task 1 reads `openfoodfacts_export.csv` as a tab-separated file and then collects a live serum export from the Open Beauty Facts portal. Tasks 2-4 read `reviews_0-250.csv` from the repository root or the task notebook's parent folder. The CSV datasets are intentionally excluded from GitHub; get them from their original sources and add the source URLs and license/attribution details here before submitting. Do not upload review data unless you have confirmed its license and permission to redistribute it.
 
 ## Data sources and attribution
 
-- **Open Food Facts export:** [Open Food Facts](https://world.openfoodfacts.org/) product database. The database is published under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1.0/) and individual contents under the [Database Contents License](https://opendatacommons.org/licenses/dbcl/1.0/). Review the [terms of use](https://world.openfoodfacts.org/terms-of-use) before redistributing data.
+- **Open Beauty Facts export and serum scrape:** [Open Beauty Facts](https://world.openbeautyfacts.org/). Its database is published under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1.0/) and individual contents under the [Database Contents License](https://opendatacommons.org/licenses/dbcl/1.0/). Review the [terms of use](https://world.openbeautyfacts.org/terms-of-use) before redistributing data.
 - **Serum scrape:** [Open Beauty Facts serum search](https://world.openbeautyfacts.org/cgi/search.pl?search_terms=serum&search_simple=1&action=process&page_size=100). Its data reuse terms are described in the [Open Beauty Facts terms of use](https://world.openbeautyfacts.org/terms-of-use).
 - **Customer reviews:** Add the exact source/download URL and license for `reviews_0-250.csv` here. The original source cannot be determined from the file alone.
 
