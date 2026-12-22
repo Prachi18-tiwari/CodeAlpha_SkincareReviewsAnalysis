@@ -14,7 +14,7 @@ This project is structured to demonstrate three tasks from the CodeAlpha Data An
 
 The scraping notebook is supplementary, not one of the three tasks claimed above: it includes a Books to Scrape demo unrelated to skincare and an Open Beauty Facts API request that retrieves one page of serum results. Do not present the book scrape as skincare analysis.
 
-The brief requires a repository named `CodeAlpha_ProjectName`. A suitable name for this project is `CodeAlpha_SkincareReviewsAnalysis`; rename the GitHub repository to this pattern before submitting if required by your coordinator.
+The public GitHub repository is named `CodeAlpha_SkincareReviewsAnalysis`, following the required `CodeAlpha_ProjectName` format.
 
 ## Project contents
 
@@ -69,7 +69,7 @@ A TF-IDF and logistic-regression baseline achieved 85% overall accuracy on the h
 
 ## CodeAlpha submission checklist
 
-- Confirm the GitHub repository name follows `CodeAlpha_ProjectName`.
+- The GitHub repository name follows `CodeAlpha_ProjectName`.
 - Include the original dataset source and license in this README.
 - Record a short video explaining the three tasks, key findings, and model limitations; post it on LinkedIn with the repository link and tag `@CodeAlpha`.
 - Submit the completed work using the form shared by the internship coordinator.
