@@ -12,14 +12,14 @@ This project is structured to demonstrate three tasks from the CodeAlpha Data An
 | Task 3 — Data Visualization | Use Matplotlib and Seaborn charts to communicate rating distributions and group comparisons. |
 | Task 4 — Sentiment Analysis | Classify review text as positive, neutral, or negative with TF-IDF and logistic regression, then evaluate the model. |
 
-The scraping notebook is supplementary, not one of the three tasks claimed above: it includes a Books to Scrape demo unrelated to skincare and an Open Beauty Facts API request that retrieves one page of serum results. Do not present the book scrape as skincare analysis.
+The skincare product collection notebook is supplementary; the three tasks claimed above are EDA, visualization, and sentiment analysis.
 
 The public GitHub repository is named `CodeAlpha_SkincareReviewsAnalysis`, following the required `CodeAlpha_ProjectName` format.
 
 ## Project contents
 
 - `eda.ipynb` — review exploration, visualizations, text preparation, and sentiment model.
-- `01_scraping.ipynb` — examples of collecting book data from Books to Scrape and serum product data from Open Beauty Facts.
+- `01_scraping.ipynb` — queries Open Beauty Facts for serum product data.
 - `requirements.txt` — Python packages used by the notebooks.
 
 The CSV datasets are intentionally not included in this repository. They may contain extensive review text and author identifiers, and the large review file is not appropriate to commit to GitHub.
@@ -50,7 +50,7 @@ The EDA notebook currently loads `reviews_0-250.csv` and `product_info.csv`. Add
 
 4. Open `eda.ipynb` after placing the required CSV files in the project root.
 
-The supplementary scraping notebook makes HTTP requests to public demo/data services and requires an internet connection.
+The supplementary data collection notebook makes an HTTP request to Open Beauty Facts and requires an internet connection.
 
 ## Current findings
 
